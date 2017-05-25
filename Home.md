@@ -7,4 +7,4 @@
 1.  Aplicação tablet android
 
 # Roteiro de uso do sistema 
-[Roteiro de uso]()
+[Roteiro de uso](https://github.com/prefeiturasp/SME-SGP/wiki/Roteiro-de-uso)
